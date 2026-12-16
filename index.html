@@ -7,8 +7,8 @@
 html,body{height:100%;margin:0;overflow:hidden}
 body{background:#3a3733;color:var(--ink);font:400 18px/1.7 'Source Serif 4',Georgia,serif;display:flex;flex-direction:column}
 main{flex:1;position:relative;width:100%;max-width:720px;margin:0 auto;perspective:2200px;min-height:0}
-.page{position:absolute;inset:0;background:linear-gradient(90deg,#0000001f,#0000000a 14px,#0000 44px),var(--paper);overflow-y:auto;overflow-x:hidden;transform-origin:left center;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .65s cubic-bezier(.4,0,.2,1),visibility .65s;touch-action:pan-y;padding:32px 28px 48px;box-sizing:border-box;box-shadow:0 0 18px #0002}
-.page.turned{transform:rotateY(-110deg);visibility:hidden}
+.page{position:absolute;inset:0;background:linear-gradient(90deg,#0000001f,#0000000a 14px,#0000 44px),var(--paper);overflow-y:auto;overflow-x:hidden;transform-origin:left center;transition:transform .65s cubic-bezier(.4,0,.2,1),opacity .65s;touch-action:pan-y;padding:32px 28px 48px;box-sizing:border-box;box-shadow:0 0 18px #0002}
+.page.turned{transform:rotateY(-90deg);opacity:0;pointer-events:none}
 #num{position:absolute;right:12px;bottom:8px;z-index:99;font:600 13px 'Libre Franklin',Arial,sans-serif;background:var(--paper);color:var(--ink);padding:0 6px;pointer-events:none}
 .name b{display:inline-block;white-space:nowrap;font-weight:400;font-size:10.5vw;line-height:1.1}
 .name{font:400 clamp(28px,7vw,44px)/1.1 'Libre Caslon Display',Georgia,serif;color:var(--blue);text-align:center;margin:8px 0;padding-bottom:10px;border-bottom:3px double var(--ink);font-optical-sizing:auto}
